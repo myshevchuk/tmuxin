@@ -25,6 +25,10 @@ curl -fsSL https://raw.githubusercontent.com/myshevchuk/tmuxin/main/tmux.conf -o
 Start a fresh tmux server to use the installed configuration. Reloading the
 file in a running server can leave bindings from its previous configuration.
 
+Put personal settings and plugins in `~/.tmux.local.conf`. tmuxin reads that
+file last if it exists, so its settings override the defaults. There is no
+prefix key, so bind plugin commands in a mode's key table, such as `session`.
+
 ## Use the modes
 
 A Ctrl shortcut changes the active mode without a tmux prefix key. The line
